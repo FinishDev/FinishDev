@@ -16,4 +16,4 @@ I help small teams and solo founders take AI-built apps from "works on my machin
 
 ### Work with me
 - Kmong (Korean): coming soon
-- Fiverr (English): coming soon
+- Fiverr (English): [finishdev](https://www.fiverr.com/finishdev)
